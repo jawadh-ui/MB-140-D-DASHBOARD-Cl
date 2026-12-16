@@ -23,9 +23,6 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Prepare and Build APK
         run: |
           GRADLE_DIR=$(dirname $(find project_files -name "gradlew" | head -n 1))
